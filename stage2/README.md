@@ -1,0 +1,7 @@
+- [什么是向量](https://help.aliyun.com/zh/document_detail/2584947.html)
+- [什么是Embedding](https://frankchiu.io/ai-vector-search-intro/)
+- [什么是向量数据库](https://zhuanlan.zhihu.com/p/649012571)
+- [AI 数学基础](https://involutionhell.com/zh/docs/learn/ai/ai-math-basics/math-foundations)
+- [人工智能的数学基础(比较全)](https://datawhalechina.github.io/math-for-ai/#/ch1/ch1)
+- [传统ML数学-凸优化](https://www.cnblogs.com/nickchen121/p/14900036.html)
+- [深度学习数学-模式分类](./模式分类.pdf)
